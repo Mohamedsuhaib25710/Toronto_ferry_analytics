@@ -61,15 +61,15 @@ st.write("""
 """)
 st.header("Visual Analytics")
 
-st.image("charts/sales_month.png",
+st.image("sales_month.png",
          caption="Sales by Month")
 
-st.image("charts/redemption_month.png",
+st.image("redemption_month.png",
          caption="Redemption by Month")
 
-st.image("charts/hourly_comparison.png",
+st.image("hourly_comparison.png",
          caption="Sales vs Redemption by Hour")
 
-st.image("charts/weekend_weekday.png",
+st.image("weekend_weekday.png",
          caption="Weekend vs Weekday Sales")
 st.success("Research Paper ✅ | Executive Summary ✅ | Dashboard In Progress  ✅ ")
